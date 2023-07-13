@@ -12,7 +12,7 @@ With Ubuntu 22.10 (Kinetic) / Fedora 36 / latest Flatpak (OBS-29) use
 [DroidCam OBS Plugin v2.0.1](https://github.com/dev47apps/droidcam-obs-plugin/releases/tag/2.0.1) `FFMpeg-5`  
 [DroidCam OBS Plugin v2.1.0](https://github.com/dev47apps/droidcam-obs-plugin/releases/tag/2.1.0) `FFMpeg-5`   
 
-Other distro users can check which FFMpeg version their system is using, and download accordingly.  
+Other distros: check which FFMpeg version your system is using, and download accordingly.  
 Specifically, it is the `libavcodec` package that matters:  
 libavcodec58 == ffmpeg-4  
 libavcodec59 == ffmpeg-5  
