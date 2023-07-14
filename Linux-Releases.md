@@ -1,5 +1,5 @@
 ### Option 1 - Flathub
-https://flathub.org/apps/details/com.obsproject.Studio.Plugin.DroidCam
+`flatpak install flathub com.obsproject.Studio.Plugin.DroidCam`
 
 ### Option 2 - Install via zip file
 The DroidCam plugin releases are made to be generic and mostly self contained. The main dependency is ffmpeg.
