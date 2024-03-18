@@ -6,7 +6,7 @@ The DroidCam plugin releases are made to be generic and mostly self contained. T
 
 `FFMpeg-4` - Ubuntu 22.04 Jammy (and lower)  
 `FFMpeg-5` - Ubuntu 22.10 Kinetic  
-`FFMpeg-6` - Ubuntu 23.10 Mantic  
+`FFMpeg-6` - Ubuntu 23.10 Mantic / Flatpak
 
 You may check which FFMpeg version your system is using, and download accordingly.  
 Specifically, it is the `libavcodec` package that matters:  
