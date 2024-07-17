@@ -9,10 +9,10 @@ Specifically, it is the `libavcodec` package that matters:
 libavcodec58 == ffmpeg-4  
 libavcodec59 == ffmpeg-5  
 libavcodec60 == ffmpeg-6  
-an so on...  
+...  
+
+Flatpak based releases should be compatible with your system as long as the ffmpeg version matches.
 
 [DroidCam OBS Plugin Releases](https://github.com/dev47apps/droidcam-obs-plugin/releases)
 
 **Consult the README.TXT in the download zip on how to install.**
-
-Flatpak based releases should be compatible with your system as long as the ffmpeg version matches. 
